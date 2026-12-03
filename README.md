@@ -1,16 +1,41 @@
-## Hi there 👋
+# Hi there! 👋 I'm an ECE Student
 
-<!--
-**mythilimurugesan84/mythilimurugesan84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Electronics & Communication Engineering | Embedded Systems | IoT
 
-Here are some ideas to get you started:
+🎓 I'm a 2nd-year Electronics and Communication Engineering student passionate about Embedded Systems, IoT, and technology.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 👨‍💻 About Me
+- 🌱 Currently learning Embedded Systems and IoT.
+- 💡 Interested in Microcontrollers and Electronics.
+- 💻 Programming with C, Python, and Java.
+- 🔬 Exploring practical electronics and hardware projects.
+- 🎯 Goal: Build a career in Core Electronics and Embedded Systems.
+
+### 🛠️ Programming Languages
+- C
+- Python
+- Java
+
+### ⚡ Areas of Interest
+- Embedded Systems
+- Internet of Things (IoT)
+- Microcontrollers
+- Digital Electronics
+- Circuit Design
+- Firmware Development
+
+### 📚 Currently Learning
+- Arduino and ESP32
+- Embedded C
+- Sensors and Interfacing
+- UART, SPI, and I2C communication
+
+### 🚀 Projects
+*My project portfolio is currently growing. Stay tuned!*
+
+### 🤝 Connect With Me
+- GitHub: https://github.com/mythilimurugesan84
+- LinkedIn: https://www.linkedin.com/in/mythili-murugesan-6214593b7
+---
+
+⭐ Thanks for visiting my profile!
